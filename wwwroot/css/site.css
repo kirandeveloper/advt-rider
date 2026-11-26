@@ -1,0 +1,46 @@
+@layer base {
+    html, body {
+        margin: 0;
+        padding: 0;
+    }
+
+    body {
+        overscroll-behavior: none;
+    }
+
+    main > :first-child {
+        margin-top: 0 !important;
+    }
+
+    main > :last-child {
+        margin-bottom: 0 !important;
+    }
+}
+
+::-webkit-scrollbar {
+    display: none;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-width: 320px;
+    font-family: Inter, Arial, sans-serif;
+}
+
+button, input {
+    font: inherit;
+}
+
+img {
+    max-width: 100%;
+}
+
+@media (max-width: 767px) {
+    header > div {
+        padding-left: 0.75rem;
+        padding-right: 0.75rem;
+    }
+}

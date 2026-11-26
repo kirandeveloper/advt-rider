@@ -1,0 +1,635 @@
+@page
+@model advtrider.Pages.IndexModel
+@{
+    Layout = null;
+}
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_standard" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><link href="/css/site.css" rel="stylesheet" /><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"surface-container-high":"#dee9fc","surface":"#f8f9ff","surface-container-low":"#eff4ff","on-secondary":"#ffffff","primary-fixed":"#ffdea7","on-tertiary-fixed":"#002113","surface-bright":"#f8f9ff","on-tertiary-fixed-variant":"#005236","secondary-fixed":"#dce2f7","outline-variant":"#d5c4ac","on-error-container":"#93000a","on-tertiary-container":"#005d3f","tertiary-fixed":"#6ffbbe","primary-fixed-dim":"#ffbb1e","secondary-fixed-dim":"#c0c6db","on-error":"#ffffff","surface-container-lowest":"#ffffff","surface-container":"#e6eeff","primary-container":"#fdb813","secondary":"#575e70","inverse-primary":"#ffbb1e","primary":"#7c5800","surface-dim":"#d0dbed","tertiary":"#006c49","on-secondary-container":"#5c6274","error":"#ba1a1a","on-primary-fixed":"#271900","on-background":"#121c2a","on-secondary-fixed":"#141b2b","on-primary-container":"#6b4b00","surface-container-highest":"#d9e3f6","on-tertiary":"#ffffff","tertiary-fixed-dim":"#4edea3","on-secondary-fixed-variant":"#404758","on-primary-fixed-variant":"#5e4200","inverse-on-surface":"#eaf1ff","inverse-surface":"#27313f","on-primary":"#ffffff","outline":"#837560","secondary-container":"#d9dff5","error-container":"#ffdad6","on-surface":"#121c2a","surface-variant":"#d9e3f6","background":"#f8f9ff","tertiary-container":"#4bdca1","on-surface-variant":"#504533","surface-tint":"#7c5800"},borderRadius:{DEFAULT:"1rem",lg:"2rem",xl:"3rem",full:"9999px"},spacing:{"gutter-sm":"0.75rem","margin-sm":"0.75rem","space-sm":"0.5rem",margin:"1rem","space-xl":"2rem","space-xs":"0.25rem","margin-lg":"2rem",gutter:"1rem","gutter-lg":"1.5rem","space-md":"1rem","space-lg":"1.5rem"},fontFamily:{"headline-xl":["Plus Jakarta Sans"],"body-sm":["Inter"],"label-sm":["Plus Jakarta Sans"],"headline-md":["Plus Jakarta Sans"],"label-lg":["Plus Jakarta Sans"],"headline-lg":["Plus Jakarta Sans"],"label-md":["Plus Jakarta Sans"],"headline-lg-mobile":["Plus Jakarta Sans"],"body-md":["Inter"],"headline-sm":["Plus Jakarta Sans"],"headline-xl-mobile":["Plus Jakarta Sans"],"body-lg":["Inter"]},fontSize:{"headline-xl":["40px",{lineHeight:"48px",letterSpacing:"-0.03em",fontWeight:"800"}],"body-sm":["12px",{lineHeight:"16px",letterSpacing:"0.01em",fontWeight:"400"}],"label-sm":["10px",{lineHeight:"12px",letterSpacing:"0.05em",fontWeight:"700"}],"headline-md":["20px",{lineHeight:"28px",letterSpacing:"-0.015em",fontWeight:"700"}],"label-lg":["14px",{lineHeight:"18px",letterSpacing:"0.02em",fontWeight:"700"}],"headline-lg":["32px",{lineHeight:"40px",letterSpacing:"-0.02em",fontWeight:"700"}],"label-md":["12px",{lineHeight:"16px",letterSpacing:"0.03em",fontWeight:"600"}],"headline-lg-mobile":["24px",{lineHeight:"32px",letterSpacing:"-0.02em",fontWeight:"700"}],"body-md":["14px",{lineHeight:"20px",letterSpacing:"0em",fontWeight:"400"}],"headline-sm":["18px",{lineHeight:"24px",letterSpacing:"-0.01em",fontWeight:"600"}],"headline-xl-mobile":["30px",{lineHeight:"36px",letterSpacing:"-0.025em",fontWeight:"800"}],"body-lg":["16px",{lineHeight:"24px",letterSpacing:"-0.005em",fontWeight:"500"}]}}}}</script></head><body class="bg-background font-body-md text-on-surface"><header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 w-full px-gutter-lg flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-lg"><a class="flex items-center gap-space-sm" data-path="home" href="#"><div class="w-10 h-10 rounded bg-primary-container flex items-center justify-center shadow-sm"><span class="material-symbols-outlined text-on-primary-container text-[24px]">bolt</span></div><div class="flex flex-col"><span class="font-headline-sm text-headline-sm tracking-tight text-on-surface leading-none">ADVT-RIDER</span><span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Urban Velocity</span></div></a><div class="h-6 w-px bg-surface-container-highest hidden lg:block"></div><div class="hidden md:flex items-center gap-space-xs px-space-sm py-1.5 rounded-full bg-surface-container-low text-on-surface"><span class="material-symbols-outlined text-primary text-[18px]">location_on</span><span class="font-label-md text-label-md text-on-surface">Bengaluru</span><span class="material-symbols-outlined text-secondary text-[16px]">keyboard_arrow_down</span></div></div><nav class="hidden xl:flex items-center gap-space-xs p-1 bg-surface-container-low rounded-full" data-active-classes="bg-primary-container text-on-primary-container font-label-lg rounded-full"><a aria-current="page" class="px-space-md py-2 transition-all bg-primary-container text-on-primary-container font-label-lg rounded-full" data-path="home" href="#">Home</a><a class="px-space-md py-2 rounded-full font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-all" data-path="rides" href="#">Rides</a><a class="px-space-md py-2 rounded-full font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-all" data-path="delivery" href="#">Delivery</a><a class="px-space-md py-2 rounded-full font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-all" data-path="captain-portal" href="#">Captain Portal</a><a class="px-space-md py-2 rounded-full font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-all" data-path="advt-pass" href="#">ADVT Pass</a><a class="px-space-md py-2 rounded-full font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-all" data-path="safety-shield" href="#">Safety Shield</a></nav><div class="flex items-center gap-space-md"><a class="hidden sm:flex items-center gap-space-xs px-space-md py-2 rounded-full bg-error-container text-on-error-container hover:bg-error hover:text-on-error transition-colors" data-path="safety-shield" href="#"><span class="material-symbols-outlined text-[18px]">e911_emergency</span><span class="font-label-md text-label-md uppercase tracking-wider">SOS</span></a><div class="flex items-center gap-space-xs px-space-md py-1.5 rounded-full bg-surface-container-high text-on-surface"><span class="material-symbols-outlined text-primary text-[18px]">account_balance_wallet</span><div class="flex flex-col text-left"><span class="font-label-sm text-label-sm text-secondary leading-none">Balance</span><span class="font-label-lg text-label-lg text-on-surface leading-tight">₹420</span></div><button class="w-5 h-5 ml-1 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center" type="button"><span class="material-symbols-outlined text-[14px]">add</span></button></div><div class="flex items-center gap-space-xs pl-space-xs"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><span class="material-symbols-outlined text-on-surface-variant text-[20px] hidden sm:block">expand_more</span></div></div></div>
+<form method="post" asp-page="/Logout" class="ml-3 inline-flex">
+  <button type="submit" class="rounded-full px-4 py-2 text-sm font-bold bg-primary text-white hover:opacity-90">
+    Sign out
+  </button>
+</form>
+</header><main class="w-full pt-20 bg-background min-h-[calc(100vh-180px)]"><div class="flex flex-col w-full">
+<link href="css/style.css" rel="stylesheet" />
+<!-- HERO DESPATCH & ESTIMATOR SECTION -->
+<section class="relative w-full overflow-hidden bg-surface pb-space-xl pt-space-lg">
+<!-- Ambient Velocity Glows -->
+<div class="pointer-events-none absolute -top-24 left-1/2 -translate-x-1/2 w-[900px] h-[360px] bg-gradient-to-b from-primary-fixed/30 via-primary-container/10 to-transparent blur-3xl opacity-60"></div>
+<div class="w-full px-gutter-lg max-w-7xl mx-auto flex flex-col gap-space-xl relative z-10">
+<!-- Top Tactical Badge & Main Header -->
+<div class="flex flex-col items-start gap-space-sm max-w-4xl">
+<div class="inline-flex items-center gap-space-xs px-space-sm py-1 rounded-full bg-surface-container-high shadow-sm">
+<span class="inline-block w-2 h-2 rounded-full bg-tertiary animate-pulse"></span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface font-bold">Urban Velocity Network 2.4 LIVE</span>
+<span class="text-secondary font-label-sm text-label-sm">• Sub-2 Min Dispatches</span>
+</div>
+<h1 class="font-headline-xl text-headline-xl text-on-surface tracking-tight">
+          India's Fastest Urban Commute &amp; <span class="bg-gradient-to-r from-primary to-primary-container bg-clip-text text-transparent">Parcel Mesh</span>
+</h1>
+<p class="font-body-lg text-body-lg text-secondary max-w-2xl">
+          Beat peak traffic with instant bike taxis, rain-ready autos, hyper-local parcel courier, and guaranteed zero-surge passes across major metro corridors.
+        </p>
+</div>
+<!-- Hero Bento: Interactive Booking Console (Left) + Kinetic Dispatch Radar (Right) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-stretch">
+<!-- Left: Dispatch Booking Console (7 Cols) -->
+<div class="lg:col-span-7 bg-surface-container-lowest rounded-lg p-space-lg shadow-xl flex flex-col justify-between">
+<div>
+<!-- Tab Switcher -->
+<div class="flex items-center p-1 bg-surface-container-low rounded-full gap-1 mb-space-lg">
+<button class="flex-1 py-2.5 rounded-full font-label-lg text-label-lg bg-primary-container text-on-primary-container shadow-sm flex items-center justify-center gap-space-xs transition-all" id="tab-commute" onclick="switchTab('commute')">
+<span class="material-symbols-outlined text-[18px]">two_wheeler</span>
+<span>Daily Commute</span>
+</button>
+<button class="flex-1 py-2.5 rounded-full font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface flex items-center justify-center gap-space-xs transition-all" id="tab-parcel" onclick="switchTab('parcel')">
+<span class="material-symbols-outlined text-[18px]">package_2</span>
+<span>Express Parcel</span>
+</button>
+<button class="flex-1 py-2.5 rounded-full font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface flex items-center justify-center gap-space-xs transition-all" id="tab-pass" onclick="switchTab('pass')">
+<span class="material-symbols-outlined text-[18px]">loyalty</span>
+<span>Corporate Pass</span>
+</button>
+</div>
+<!-- Route Inputs Container -->
+<div class="flex flex-col gap-space-sm bg-surface-container-low rounded-DEFAULT p-space-md mb-space-md relative">
+<!-- Route Connector Line -->
+<div class="absolute left-[29px] top-[40px] bottom-[40px] w-0.5 bg-surface-container-highest flex flex-col justify-between items-center">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span>
+</div>
+<!-- Pickup Input Row -->
+<div class="flex items-center gap-space-md bg-surface-container-lowest rounded-DEFAULT px-space-md py-3 shadow-sm">
+<div class="w-5 h-5 rounded-full bg-tertiary-container flex items-center justify-center flex-shrink-0">
+<span class="w-2 h-2 rounded-full bg-tertiary"></span>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<span class="font-label-sm text-label-sm text-secondary uppercase font-bold">Pickup Location</span>
+<input class="w-full bg-transparent font-body-md text-body-md text-on-surface outline-none placeholder:text-secondary truncate" id="pickup-input" placeholder="Enter pickup hub or landmark" type="text" value="Koramangala 5th Block, Bengaluru">
+</div>
+<button class="p-1 rounded-full text-primary hover:bg-surface-container-high transition-colors" onclick="useCurrentLocation()" title="Locate Me">
+<span class="material-symbols-outlined text-[20px]">my_location</span>
+</button>
+</div>
+<!-- Drop Input Row -->
+<div class="flex items-center gap-space-md bg-surface-container-lowest rounded-DEFAULT px-space-md py-3 shadow-sm">
+<div class="w-5 h-5 rounded-full bg-on-surface flex items-center justify-center flex-shrink-0">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<span class="font-label-sm text-label-sm text-secondary uppercase font-bold" id="drop-label">Drop Destination</span>
+<input class="w-full bg-transparent font-body-md text-body-md text-on-surface outline-none placeholder:text-secondary truncate" id="drop-input" placeholder="Enter destination address" type="text" value="Indiranagar 100ft Road Metro">
+</div>
+<button class="p-1 rounded-full text-secondary hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[20px]">history</span>
+</button>
+</div>
+</div>
+<!-- Quick Commute Destination Chips -->
+<div class="flex items-center gap-space-xs flex-wrap mb-space-lg">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary mr-1">Frequent:</span>
+<button class="px-3 py-1.5 rounded-full bg-surface-container font-label-md text-label-md text-on-surface hover:bg-primary-fixed hover:text-on-primary-fixed transition-colors flex items-center gap-1" onclick="setDrop('Indiranagar Metro Station')">
+<span class="material-symbols-outlined text-[14px]">train</span> Indiranagar Metro
+              </button>
+<button class="px-3 py-1.5 rounded-full bg-surface-container font-label-md text-label-md text-on-surface hover:bg-primary-fixed hover:text-on-primary-fixed transition-colors flex items-center gap-1" onclick="setDrop('Ecospace Business Park, Bellandur')">
+<span class="material-symbols-outlined text-[14px]">apartment</span> Tech Parks
+              </button>
+<button class="px-3 py-1.5 rounded-full bg-surface-container font-label-md text-label-md text-on-surface hover:bg-primary-fixed hover:text-on-primary-fixed transition-colors flex items-center gap-1" onclick="setDrop('HSR Layout Sector 1')">
+<span class="material-symbols-outlined text-[14px]">pin_drop</span> HSR Layout
+              </button>
+<button class="px-3 py-1.5 rounded-full bg-surface-container font-label-md text-label-md text-on-surface hover:bg-primary-fixed hover:text-on-primary-fixed transition-colors flex items-center gap-1" onclick="setDrop('KIAL Airport T2 Express')">
+<span class="material-symbols-outlined text-[14px]">flight</span> Airport Hub
+              </button>
+</div>
+</div>
+<!-- Quick Action Bar -->
+<div class="flex flex-col sm:flex-row items-center justify-between gap-space-md pt-space-md bg-surface-container-lowest">
+<div class="flex items-center gap-space-sm w-full sm:w-auto">
+<div class="w-10 h-10 rounded-full bg-tertiary-container flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-tertiary text-[20px]">verified_user</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-bold">Lock-in Fare Guaranteed</span>
+<span class="font-body-sm text-body-sm text-secondary">No cancellation fees on arrival delay</span>
+</div>
+</div>
+<button class="w-full sm:w-auto px-space-xl py-3.5 rounded-full bg-primary-container text-on-primary-container hover:opacity-95 font-label-lg text-label-lg shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-space-xs" onclick="calculateFareMock()">
+<span>Check Fare &amp; Availability</span>
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Right: Realtime Velocity Radar Canvas (5 Cols) -->
+<div class="lg:col-span-5 bg-surface-container-high rounded-lg p-space-lg flex flex-col justify-between relative overflow-hidden shadow-md">
+<!-- Background Telemetry Graphics -->
+<div class="absolute -right-12 -top-12 w-64 h-64 rounded-full bg-primary-fixed/40 blur-2xl pointer-events-none"></div>
+<div class="flex items-center justify-between z-10">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">radar</span>
+<span class="font-label-lg text-label-lg text-on-surface font-bold">Corridor Telemetry</span>
+</div>
+<span class="px-space-xs py-0.5 rounded bg-tertiary-container text-on-tertiary-container font-label-sm text-label-sm uppercase font-bold tracking-wider">Live Traffic: Normal</span>
+</div>
+<!-- Radar Mini Simulation Map Card -->
+<div class="my-space-md bg-surface-container-lowest rounded-DEFAULT p-space-md shadow-sm relative z-10 flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Route Vector</span>
+<span class="font-label-md text-label-md text-on-surface font-bold">KOR-5 ➔ IND-100FT</span>
+</div>
+<span class="font-label-sm text-label-sm text-tertiary font-bold">6.8 km • 14 min</span>
+</div>
+<!-- Visual Segment Progress Bar -->
+<div class="w-full h-2 rounded-full bg-surface-container flex overflow-hidden">
+<div class="h-full bg-tertiary w-3/5 rounded-l-full"></div>
+<div class="h-full bg-primary-container w-1/4"></div>
+<div class="h-full bg-surface-container-highest w-3/20 rounded-r-full"></div>
+</div>
+<div class="flex items-center justify-between text-secondary font-body-sm text-body-sm pt-1">
+<span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-tertiary"></span> Intermediate Ring Rd (Clear)</span>
+<span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-primary-container"></span> Domlur Flyover (Slight Slow)</span>
+</div>
+</div>
+<!-- Quick Estimated Options Row -->
+<div class="grid grid-cols-2 gap-space-sm z-10">
+<div class="p-space-sm bg-surface-container-lowest rounded-DEFAULT flex flex-col justify-between shadow-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-secondary font-bold uppercase">Bike Taxi</span>
+<span class="px-1.5 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm">2m ETA</span>
+</div>
+<div class="flex items-baseline justify-between mt-2">
+<span class="font-headline-sm text-headline-sm text-on-surface">₹64</span>
+<span class="font-body-sm text-body-sm text-secondary line-through">₹85</span>
+</div>
+</div>
+<div class="p-space-sm bg-surface-container-lowest rounded-DEFAULT flex flex-col justify-between shadow-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-secondary font-bold uppercase">City Auto</span>
+<span class="px-1.5 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">4m ETA</span>
+</div>
+<div class="flex items-baseline justify-between mt-2">
+<span class="font-headline-sm text-headline-sm text-on-surface">₹112</span>
+<span class="font-body-sm text-body-sm text-secondary line-through">₹130</span>
+</div>
+</div>
+</div>
+<!-- Bottom Captain Radar Ping -->
+<div class="flex items-center justify-between pt-space-sm text-on-surface z-10">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[18px]">near_me</span>
+<span class="font-body-sm text-body-sm font-medium">42 Captains active in 1.2km radius</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary font-bold">110s Dispatch SLA</span>
+</div>
+</div>
+</div>
+<!-- Trust Statistics Strip -->
+<div class="grid grid-cols-2 md:grid-cols-4 gap-space-md p-space-lg bg-surface-container-lowest rounded-lg shadow-sm">
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded bg-primary-fixed flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-on-primary-fixed text-[26px]">speed</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md text-on-surface">15M+</span>
+<span class="font-body-sm text-body-sm text-secondary">Rides Completed Safely</span>
+</div>
+</div>
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded bg-tertiary-container flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-on-tertiary-container text-[26px]">timer</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md text-on-surface">110s</span>
+<span class="font-body-sm text-body-sm text-secondary">Average Doorstep Pickup</span>
+</div>
+</div>
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded bg-secondary-fixed flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-on-secondary-fixed text-[26px]">star</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md text-on-surface">4.9★</span>
+<span class="font-body-sm text-body-sm text-secondary">180k+ Verified Reviews</span>
+</div>
+</div>
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded bg-primary-container flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-on-primary-container text-[26px]">shield_with_heart</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md text-on-surface">Zero Surge</span>
+<span class="font-body-sm text-body-sm text-secondary">Guaranteed with ADVT Pass</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- MULTI-SERVICE SHOWCASE GRID -->
+<section class="w-full py-space-xl bg-surface-container-low">
+<div class="w-full px-gutter-lg max-w-7xl mx-auto flex flex-col gap-space-lg">
+<!-- Section Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-sm">
+<div class="flex flex-col gap-1">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Urban Fleet Capabilities</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Micro-Mobility Engineered for Street Grit</h2>
+</div>
+<p class="font-body-md text-body-md text-secondary max-w-md">
+          Choose the exact mode for your schedule: lane-splitting bikes, weather-tight autos, or point-to-point courier courier lockboxes.
+        </p>
+</div>
+<!-- 4-Card Service Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- Service 1: Bike Taxi -->
+<div class="group bg-surface-container-lowest rounded-lg p-space-lg shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
+<div>
+<div class="w-full h-44 rounded-DEFAULT overflow-hidden mb-space-md relative bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A modern electric commuter motorcycle navigating a sunny city boulevard with an amber-helmeted rider in crisp streetwear, professional photography, urban mobility, warm daylight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFoiZZoDpF2llpeXbKXc95PW7dFvpq8ycnn_ANo8Jy6W_VaqbGWhFNSxnoKen3yQzRVW9DSuux-uE9GK0syR9YrpDKQePt_hidUDSFOXTriaX2OIIIE-gQfgLpUCalxN2VGWVGis9JfFqyqSLC0jGIINopbIV0FnUKNBxQJZbStVj2Lekju4nvujYKx9uoR6uf7Y0QpRAKPtLlch-6fZyJ1TDYFr60AhMCbc5y2uwmljwCm4xpqseE">
+<span class="absolute top-3 left-3 px-2 py-1 rounded bg-on-surface text-surface font-label-sm text-label-sm font-bold uppercase tracking-wider">Fastest Route</span>
+</div>
+<div class="flex items-center justify-between mb-space-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Bike Taxi</h3>
+<span class="font-label-lg text-label-lg text-primary">From ₹29</span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary mb-space-md">
+              Fastest cut-through peak Bengaluru traffic jams. Equipped with dual sanitized helmets and real-time speed monitoring.
+            </p>
+</div>
+<div class="flex flex-col gap-space-xs pt-space-sm bg-surface-container-low rounded-DEFAULT p-space-sm">
+<div class="flex items-center gap-space-xs text-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-tertiary text-[16px]">check_circle</span>
+<span>Lane bypass through choke points</span>
+</div>
+<div class="flex items-center gap-space-xs text-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-tertiary text-[16px]">check_circle</span>
+<span>Hygienic disposable hair nets</span>
+</div>
+</div>
+</div>
+<!-- Service 2: City Auto -->
+<div class="group bg-surface-container-lowest rounded-lg p-space-lg shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
+<div>
+<div class="w-full h-44 rounded-DEFAULT overflow-hidden mb-space-md relative bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A clean modern electric auto rickshaw in high gloss black and amber yellow detailing cruising on an urban street, rain guards visible, polished aesthetic, cinematic automotive shot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcBkg-KCwWqF9hB3VwSGPkaNJGafj-quX5cntLTOCaB_7afRYU_sK8fVJb6iFjv4qBi1HRQ7KYcD9j_oz_qmMIylQ__rL6vOP77lwTExzmzwzbwzH-fR7dyGXoikTIGMnTI6GmYV6ozNSG2Qmnoy-TS92rlXvA-QYezKrzTvLZWo0KL_T3BshCSILK6DDHr3QnH1uJ6xUJdcl83Uh6E4DRsHk35JTrrEr2GQZKyEpwSf1Z3DDaNkqD">
+<span class="absolute top-3 left-3 px-2 py-1 rounded bg-surface-container-lowest text-on-surface font-label-sm text-label-sm font-bold uppercase tracking-wider shadow-sm">Rain Ready</span>
+</div>
+<div class="flex items-center justify-between mb-space-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">City Auto</h3>
+<span class="font-label-lg text-label-lg text-primary">From ₹45</span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary mb-space-md">
+              Meter-accurate transparent fare model. Spacious 3-seater with storm curtains, verified captains, and GPS distress locks.
+            </p>
+</div>
+<div class="flex flex-col gap-space-xs pt-space-sm bg-surface-container-low rounded-DEFAULT p-space-sm">
+<div class="flex items-center gap-space-xs text-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-tertiary text-[16px]">check_circle</span>
+<span>Zero cancellation from captains</span>
+</div>
+<div class="flex items-center gap-space-xs text-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-tertiary text-[16px]">check_circle</span>
+<span>Spacious luggage legroom</span>
+</div>
+</div>
+</div>
+<!-- Service 3: Hyper-Local Parcel Courier -->
+<div class="group bg-surface-container-lowest rounded-lg p-space-lg shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
+<div>
+<div class="w-full h-44 rounded-DEFAULT overflow-hidden mb-space-md relative bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A courier rider with a secure thermal delivery backpack standing beside an electric scooter holding a sealed courier box with a digital QR code, urban background with soft morning sun" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBZ9cGngn_zETyJ2EMbpTPNR67EPGOXYaRFhWh03WqizhDYoeU7EZyUOICBykZeW_KVOx-Wujnit-on1-w65QFYz8Rgt25Yv83a1ZTMKF5DdtDEbLlxhjVd7MPdXO3EiZWy0J7dtgYHfTMEZS62o3hhxY8p6JBF0FPkQtjkUGD1311xmfS_ofHYYsK4YzMR4d2Z8tb41W_oMjimeZh_yzmgy_PJ_rxGdl1PzClXMMy6xHfhbc6_1k-">
+<span class="absolute top-3 left-3 px-2 py-1 rounded bg-tertiary text-on-tertiary font-label-sm text-label-sm font-bold uppercase tracking-wider">Sub 30-Min</span>
+</div>
+<div class="flex items-center justify-between mb-space-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Parcel Courier</h3>
+<span class="font-label-lg text-label-lg text-primary">From ₹35</span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary mb-space-md">
+              Instant lockbox &amp; 45L thermal pack dispatch. Deliver documents, keys, lunchboxes, or gadgets safely with two-step OTP handoff.
+            </p>
+</div>
+<div class="flex flex-col gap-space-xs pt-space-sm bg-surface-container-low rounded-DEFAULT p-space-sm">
+<div class="flex items-center gap-space-xs text-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-tertiary text-[16px]">check_circle</span>
+<span>Live OTP sender &amp; receiver gate</span>
+</div>
+<div class="flex items-center gap-space-xs text-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-tertiary text-[16px]">check_circle</span>
+<span>Up to 15 kg payload capacity</span>
+</div>
+</div>
+</div>
+<!-- Service 4: ADVT Power Pass -->
+<div class="group bg-gradient-to-br from-inverse-surface to-on-surface text-inverse-on-surface rounded-lg p-space-lg shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
+<div>
+<div class="w-full h-44 rounded-DEFAULT bg-surface-container-highest/10 flex flex-col justify-center items-center mb-space-md relative p-4 text-center">
+<span class="material-symbols-outlined text-primary-container text-[48px] mb-2">workspace_premium</span>
+<span class="font-headline-sm text-headline-sm text-primary-container">PASS ELITE</span>
+<span class="font-label-sm text-label-sm text-inverse-on-surface/70 uppercase tracking-widest mt-1">Unlimited Immunity</span>
+</div>
+<div class="flex items-center justify-between mb-space-xs">
+<h3 class="font-headline-sm text-headline-sm text-inverse-on-surface">ADVT Pass</h3>
+<span class="font-label-lg text-label-lg text-primary-container">₹199/mo</span>
+</div>
+<p class="font-body-sm text-body-sm text-inverse-on-surface/80 mb-space-md">
+              Save up to 40% on every commute. Enjoy priority captain dispatch during torrential rains, peak hours, and stadium exits.
+            </p>
+</div>
+<div class="flex flex-col gap-space-xs pt-space-sm bg-inverse-on-surface/10 rounded-DEFAULT p-space-sm">
+<div class="flex items-center gap-space-xs text-inverse-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-primary-container text-[16px]">verified</span>
+<span>Surge pricing total shield</span>
+</div>
+<div class="flex items-center gap-space-xs text-inverse-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-primary-container text-[16px]">verified</span>
+<span>10% flat cashback into wallet</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- "WHY ADVT-RIDER" VALUE PROPOSITION -->
+<section class="w-full py-space-xl bg-surface">
+<div class="w-full px-gutter-lg max-w-7xl mx-auto flex flex-col gap-space-xl">
+<div class="flex flex-col items-center text-center max-w-2xl mx-auto gap-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Uncompromising Safety &amp; Tech</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Engineered for Rapid Urban Resilience</h2>
+<p class="font-body-md text-body-md text-secondary">
+          Every micro-transit journey is shielded by automated telemetry, rigorous captain screening, and instant crisis intervention lines.
+        </p>
+</div>
+<!-- Feature Matrix Mosaic -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- Pillar 1 -->
+<div class="bg-surface-container-low rounded-lg p-space-lg flex flex-col gap-space-sm hover:bg-surface-container-high transition-colors">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container shadow-sm">
+<span class="material-symbols-outlined text-[24px]">route</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Dynamic Mesh Routing</h3>
+<p class="font-body-md text-body-md text-secondary">
+            Our AI engine bypasses red-light bottlenecks by continuously polling micro-alleys and neighborhood transit arteries in real time.
+          </p>
+<div class="mt-auto pt-space-xs flex items-center text-primary font-label-md text-label-md">
+<span>Learn about mesh AI</span>
+<span class="material-symbols-outlined text-[16px] ml-1">chevron_right</span>
+</div>
+</div>
+<!-- Pillar 2 -->
+<div class="bg-surface-container-low rounded-lg p-space-lg flex flex-col gap-space-sm hover:bg-surface-container-high transition-colors">
+<div class="w-12 h-12 rounded-full bg-error-container flex items-center justify-center text-on-error-container shadow-sm">
+<span class="material-symbols-outlined text-[24px]">security</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">24x7 Safety Shield &amp; 112</h3>
+<p class="font-body-md text-body-md text-secondary">
+            Direct integration with City Police Control (112) and our dedicated Rapid Response Motor Patrol unit dispatched in under 7 minutes.
+          </p>
+<div class="mt-auto pt-space-xs flex items-center text-primary font-label-md text-label-md">
+<span>Emergency protocols</span>
+<span class="material-symbols-outlined text-[16px] ml-1">chevron_right</span>
+</div>
+</div>
+<!-- Pillar 3 -->
+<div class="bg-surface-container-low rounded-lg p-space-lg flex flex-col gap-space-sm hover:bg-surface-container-high transition-colors">
+<div class="w-12 h-12 rounded-full bg-tertiary-container flex items-center justify-center text-on-tertiary-container shadow-sm">
+<span class="material-symbols-outlined text-[24px]">receipt_long</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Zero Hidden Markups</h3>
+<p class="font-body-md text-body-md text-secondary">
+            No unexpected platform fees at drop-off. You pay the exact rupee amount confirmed before dispatch begins. No disputes.
+          </p>
+<div class="mt-auto pt-space-xs flex items-center text-primary font-label-md text-label-md">
+<span>Transparent rate card</span>
+<span class="material-symbols-outlined text-[16px] ml-1">chevron_right</span>
+</div>
+</div>
+<!-- Pillar 4 -->
+<div class="bg-surface-container-low rounded-lg p-space-lg flex flex-col gap-space-sm hover:bg-surface-container-high transition-colors">
+<div class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container shadow-sm">
+<span class="material-symbols-outlined text-[24px]">pin</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">SafePass Dual-Lock OTP</h3>
+<p class="font-body-md text-body-md text-secondary">
+            Ride begins only when you and your Captain exchange an encrypted 4-digit token, ensuring you always board the right licensed vehicle.
+          </p>
+<div class="mt-auto pt-space-xs flex items-center text-primary font-label-md text-label-md">
+<span>SafePass verification</span>
+<span class="material-symbols-outlined text-[16px] ml-1">chevron_right</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CAPTAIN ONBOARDING BANNER (HIGH CONTRAST BENTO) -->
+<section class="w-full py-space-lg bg-surface">
+<div class="w-full px-gutter-lg max-w-7xl mx-auto">
+<div class="relative bg-inverse-surface text-inverse-on-surface rounded-lg p-space-lg md:p-space-xl overflow-hidden shadow-xl flex flex-col lg:flex-row items-center justify-between gap-space-xl">
+<!-- Amber Accent Slash Line -->
+<div class="absolute -left-10 -bottom-10 w-48 h-48 rounded-full bg-primary-container/20 blur-3xl pointer-events-none"></div>
+<div class="flex flex-col gap-space-md max-w-xl z-10">
+<div class="inline-flex items-center gap-space-xs px-space-sm py-1 rounded-full bg-primary-container text-on-primary-container self-start">
+<span class="material-symbols-outlined text-[16px]">sports_motorsports</span>
+<span class="font-label-sm text-label-sm uppercase font-bold tracking-wider">Captain Fleet Program</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-inverse-on-surface">
+            Drive with Pride. Earn up to <span class="text-primary-container">₹38,000/month</span> with 0% Commission Promo.
+          </h2>
+<p class="font-body-md text-body-md text-inverse-on-surface/80">
+            Enjoy instant daily bank payouts, comprehensive health cover for you and family, and flexible micro-shifts that fit your daily routine.
+          </p>
+<!-- 3-Step Process Micro Chips -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-sm pt-space-xs">
+<div class="flex items-center gap-space-xs bg-inverse-on-surface/10 rounded-DEFAULT p-2.5">
+<span class="w-6 h-6 rounded-full bg-primary-container text-on-primary-container font-label-sm text-label-sm font-bold flex items-center justify-center flex-shrink-0">1</span>
+<span class="font-label-sm text-label-sm text-inverse-on-surface">Upload DL &amp; RC</span>
+</div>
+<div class="flex items-center gap-space-xs bg-inverse-on-surface/10 rounded-DEFAULT p-2.5">
+<span class="w-6 h-6 rounded-full bg-primary-container text-on-primary-container font-label-sm text-label-sm font-bold flex items-center justify-center flex-shrink-0">2</span>
+<span class="font-label-sm text-label-sm text-inverse-on-surface">5-Min Verification</span>
+</div>
+<div class="flex items-center gap-space-xs bg-inverse-on-surface/10 rounded-DEFAULT p-2.5">
+<span class="w-6 h-6 rounded-full bg-primary-container text-on-primary-container font-label-sm text-label-sm font-bold flex items-center justify-center flex-shrink-0">3</span>
+<span class="font-label-sm text-label-sm text-inverse-on-surface">Start Earning Today</span>
+</div>
+</div>
+</div>
+<!-- CTA & Quick Register Trigger -->
+<div class="flex flex-col sm:flex-row lg:flex-col items-center gap-space-md z-10 w-full lg:w-auto">
+<div class="flex flex-col items-center lg:items-end text-center lg:text-right">
+<span class="font-headline-sm text-headline-sm text-primary-container">Next-Day Payouts</span>
+<span class="font-body-sm text-body-sm text-inverse-on-surface/70">Over 85,000 active captains nationwide</span>
+</div>
+<a class="w-full sm:w-auto px-space-xl py-4 rounded-full bg-primary-container text-on-primary-container font-label-lg text-label-lg shadow-lg hover:scale-105 transition-all text-center flex items-center justify-center gap-space-xs" data-path="captain-portal" href="#">
+<span>Join as Captain Now</span>
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- LIVE CITY COVERAGE & MOBILE APP DOWNLOAD SECTION -->
+<section class="w-full py-space-xl bg-surface-container-low">
+<div class="w-full px-gutter-lg max-w-7xl mx-auto flex flex-col gap-space-xl">
+<!-- Interactive Grid: City Hubs (Left) + App Download Console (Right) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-center">
+<!-- Left: Coverage Cloud & Live Hub Telemetry (7 Cols) -->
+<div class="lg:col-span-7 flex flex-col gap-space-md">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-bold">Operational Geofences</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Active Across 6 Ultra-Metros</h2>
+<p class="font-body-md text-body-md text-secondary">
+            Continuous dispatch corridors mapped to airport connectors, tech clusters, and suburban feeder junctions.
+          </p>
+<!-- Cities Badges Cloud -->
+<div class="flex flex-wrap gap-space-sm pt-space-xs">
+<div class="px-space-md py-2.5 rounded-full bg-surface-container-lowest shadow-sm flex items-center gap-space-xs">
+<span class="w-2.5 h-2.5 rounded-full bg-tertiary"></span>
+<span class="font-label-lg text-label-lg text-on-surface">Bengaluru (HQ)</span>
+<span class="font-label-sm text-label-sm text-secondary bg-surface-container px-2 py-0.5 rounded-full">4.2k Active</span>
+</div>
+<div class="px-space-md py-2.5 rounded-full bg-surface-container-lowest shadow-sm flex items-center gap-space-xs">
+<span class="w-2.5 h-2.5 rounded-full bg-tertiary"></span>
+<span class="font-label-lg text-label-lg text-on-surface">Hyderabad</span>
+<span class="font-label-sm text-label-sm text-secondary bg-surface-container px-2 py-0.5 rounded-full">2.9k Active</span>
+</div>
+<div class="px-space-md py-2.5 rounded-full bg-surface-container-lowest shadow-sm flex items-center gap-space-xs">
+<span class="w-2.5 h-2.5 rounded-full bg-tertiary"></span>
+<span class="font-label-lg text-label-lg text-on-surface">Delhi NCR</span>
+<span class="font-label-sm text-label-sm text-secondary bg-surface-container px-2 py-0.5 rounded-full">3.8k Active</span>
+</div>
+<div class="px-space-md py-2.5 rounded-full bg-surface-container-lowest shadow-sm flex items-center gap-space-xs">
+<span class="w-2.5 h-2.5 rounded-full bg-tertiary"></span>
+<span class="font-label-lg text-label-lg text-on-surface">Chennai</span>
+<span class="font-label-sm text-label-sm text-secondary bg-surface-container px-2 py-0.5 rounded-full">1.7k Active</span>
+</div>
+<div class="px-space-md py-2.5 rounded-full bg-surface-container-lowest shadow-sm flex items-center gap-space-xs">
+<span class="w-2.5 h-2.5 rounded-full bg-tertiary"></span>
+<span class="font-label-lg text-label-lg text-on-surface">Mumbai MMR</span>
+<span class="font-label-sm text-label-sm text-secondary bg-surface-container px-2 py-0.5 rounded-full">3.1k Active</span>
+</div>
+<div class="px-space-md py-2.5 rounded-full bg-surface-container-lowest shadow-sm flex items-center gap-space-xs">
+<span class="w-2.5 h-2.5 rounded-full bg-tertiary"></span>
+<span class="font-label-lg text-label-lg text-on-surface">Pune</span>
+<span class="font-label-sm text-label-sm text-secondary bg-surface-container px-2 py-0.5 rounded-full">1.2k Active</span>
+</div>
+</div>
+<!-- Feeder Connection Highlights -->
+<div class="p-space-md bg-surface-container-lowest rounded-DEFAULT flex items-center gap-space-md mt-space-sm shadow-sm">
+<span class="material-symbols-outlined text-primary text-[28px]">electric_bolt</span>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface">Green Corridor EV Initiative</span>
+<span class="font-body-sm text-body-sm text-secondary">Over 40% of all metropolitan daily dispatches run on zero-emission electric two-wheelers.</span>
+</div>
+</div>
+</div>
+<!-- Right: Mobile App Download & QR Scanner Bento (5 Cols) -->
+<div class="lg:col-span-5 bg-surface-container-lowest rounded-lg p-space-lg shadow-xl flex flex-col justify-between">
+<div class="flex flex-col gap-space-xs mb-space-md">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">One-Tap Booking</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Get the ADVT-RIDER App</h3>
+<p class="font-body-sm text-body-sm text-secondary">
+              Scan with your mobile camera to instantly install the progressive rider app with real-time GPS telemetry.
+            </p>
+</div>
+<div class="flex flex-col sm:flex-row items-center gap-space-md bg-surface-container-low p-space-md rounded-DEFAULT mb-space-md">
+<!-- Simulated QR Code Container -->
+<div class="w-28 h-28 bg-surface-container-lowest rounded-DEFAULT p-2 flex items-center justify-center shadow-sm flex-shrink-0 relative">
+<!-- Inline QR Visual Representation -->
+<svg class="w-full h-full text-on-surface" fill="currentColor" viewBox="0 0 100 100">
+<rect height="30" rx="4" width="30" x="0" y="0"></rect>
+<rect fill="#FFFFFF" height="18" width="18" x="6" y="6"></rect>
+<rect height="10" width="10" x="10" y="10"></rect>
+<rect height="30" rx="4" width="30" x="70" y="0"></rect>
+<rect fill="#FFFFFF" height="18" width="18" x="76" y="6"></rect>
+<rect height="10" width="10" x="80" y="10"></rect>
+<rect height="30" rx="4" width="30" x="0" y="70"></rect>
+<rect fill="#FFFFFF" height="18" width="18" x="6" y="76"></rect>
+<rect height="10" width="10" x="10" y="80"></rect>
+<rect height="8" width="8" x="40" y="10"></rect>
+<rect height="8" width="8" x="52" y="10"></rect>
+<rect fill="#FDB813" height="20" rx="2" width="20" x="40" y="40"></rect>
+<rect height="8" width="8" x="10" y="40"></rect>
+<rect height="8" width="10" x="80" y="40"></rect>
+<rect height="15" width="8" x="40" y="70"></rect>
+<rect height="8" width="10" x="60" y="70"></rect>
+<rect height="15" width="15" x="75" y="75"></rect>
+</svg>
+</div>
+<div class="flex flex-col justify-center gap-space-xs text-center sm:text-left">
+<span class="font-label-md text-label-md text-on-surface font-bold">Universal Quick Install</span>
+<span class="font-body-sm text-body-sm text-secondary">Compatible with iOS 15+ and Android 9+. Instant OTP login via WhatsApp.</span>
+<div class="flex items-center gap-1 justify-center sm:justify-start text-tertiary font-label-sm text-label-sm font-bold">
+<span class="material-symbols-outlined text-[16px]">bolt</span> Instant 8MB Download
+              </div>
+</div>
+</div>
+<!-- App Store & Play Store Action Badges -->
+<div class="grid grid-cols-2 gap-space-sm">
+<a class="flex items-center justify-center gap-space-xs py-3 px-space-sm bg-inverse-surface text-inverse-on-surface rounded-DEFAULT hover:opacity-90 transition-opacity" href="#">
+<span class="material-symbols-outlined text-[20px]">phone_iphone</span>
+<div class="flex flex-col text-left leading-none">
+<span class="font-label-sm text-[9px] uppercase tracking-wider text-inverse-on-surface/70">Download on</span>
+<span class="font-label-md text-label-md text-inverse-on-surface font-bold">App Store</span>
+</div>
+</a>
+<a class="flex items-center justify-center gap-space-xs py-3 px-space-sm bg-inverse-surface text-inverse-on-surface rounded-DEFAULT hover:opacity-90 transition-opacity" href="#">
+<span class="material-symbols-outlined text-[20px]">android</span>
+<div class="flex flex-col text-left leading-none">
+<span class="font-label-sm text-[9px] uppercase tracking-wider text-inverse-on-surface/70">Get it on</span>
+<span class="font-label-md text-label-md text-inverse-on-surface font-bold">Google Play</span>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- CLIENT INTERACTIVITY SCRIPT -->
+<script>
+  function switchTab(mode) {
+    const tabCommute = document.getElementById('tab-commute');
+    const tabParcel = document.getElementById('tab-parcel');
+    const tabPass = document.getElementById('tab-pass');
+    const dropLabel = document.getElementById('drop-label');
+    const dropInput = document.getElementById('drop-input');
+
+    // Reset styles
+    [tabCommute, tabParcel, tabPass].forEach(btn => {
+      btn.className = "flex-1 py-2.5 rounded-full font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface flex items-center justify-center gap-space-xs transition-all";
+    });
+
+    if (mode === 'commute') {
+      tabCommute.className = "flex-1 py-2.5 rounded-full font-label-lg text-label-lg bg-primary-container text-on-primary-container shadow-sm flex items-center justify-center gap-space-xs transition-all";
+      dropLabel.innerText = "Drop Destination";
+      dropInput.value = "Indiranagar 100ft Road Metro";
+      dropInput.placeholder = "Enter destination address";
+    } else if (mode === 'parcel') {
+      tabParcel.className = "flex-1 py-2.5 rounded-full font-label-lg text-label-lg bg-primary-container text-on-primary-container shadow-sm flex items-center justify-center gap-space-xs transition-all";
+      dropLabel.innerText = "Recipient Contact & Drop Hub";
+      dropInput.value = "HSR Tech Sector 3 (Attn: +91 98450 XXXXX)";
+      dropInput.placeholder = "Enter receiver address & contact";
+    } else if (mode === 'pass') {
+      tabPass.className = "flex-1 py-2.5 rounded-full font-label-lg text-label-lg bg-primary-container text-on-primary-container shadow-sm flex items-center justify-center gap-space-xs transition-all";
+      dropLabel.innerText = "Primary Transit Corridor";
+      dropInput.value = "Silk Board ➔ Whitefield EPIP Zone";
+      dropInput.placeholder = "Select your daily commute corridor";
+    }
+  }
+
+  function setDrop(addr) {
+    const dropInput = document.getElementById('drop-input');
+    if (dropInput) {
+      dropInput.value = addr;
+      dropInput.focus();
+    }
+  }
+
+  function useCurrentLocation() {
+    const pickup = document.getElementById('pickup-input');
+    if (pickup) {
+      pickup.value = "GPS: 12.9352° N, 77.6245° E (Koramangala Hub)";
+    }
+  }
+
+  function calculateFareMock() {
+    alert("Live Dispatch Telemetry: 4 Captains within 900m. Estimated Bike Taxi Fare is ₹64 (Base ₹29 + 6.8km @@ ₹5.1/km). Instant dispatch available.");
+  }
+</script></main><footer class="w-full bg-surface-container-lowest shadow-[0_1px_8px_rgba(0,0,0,0.04)] py-space-xl"><div class="w-full px-gutter-lg flex flex-col md:flex-row items-center justify-between gap-space-md"><div class="flex items-center gap-space-sm"><div class="w-6 h-6 rounded bg-primary-container flex items-center justify-center"><span class="material-symbols-outlined text-on-primary-container text-[16px]">bolt</span></div><span class="font-label-md text-label-md text-on-surface">ADVT-RIDER Dispatch Networks © 2024. Ultra-rapid urban mobility.</span></div><div class="flex items-center gap-space-lg"><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="safety-shield" href="#">Safety Guidelines</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="captain-portal" href="#">Driver Partner Terms</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="advt-pass" href="#">Subscription Policies</a></div></div></footer></body></html>

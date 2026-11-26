@@ -1,0 +1,47 @@
+@page
+@model advtrider.Pages.LoginModel
+@{
+    Layout = null;
+    ViewData["Title"] = "Sign in | ADVT-RIDER";
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>@ViewData["Title"]</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/auth.css" />
+</head>
+<body>
+<main class="auth-shell">
+    <section class="auth-card">
+        <div class="brand-mark">⚡</div>
+        <p class="eyebrow">ADVT-RIDER DISPATCH NETWORK</p>
+        <h1>Welcome back</h1>
+        <p class="subtitle">Sign in with your registered account to continue.</p>
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="validation-summary"></div>
+            <div class="field">
+                <label asp-for="Input.Email">Email address</label>
+                <input asp-for="Input.Email" type="email" autocomplete="username" placeholder="name@example.com" />
+                <span asp-validation-for="Input.Email" class="field-error"></span>
+            </div>
+            <div class="field">
+                <label asp-for="Input.Password">Password</label>
+                <input asp-for="Input.Password" type="password" autocomplete="current-password" placeholder="Enter your password" />
+                <span asp-validation-for="Input.Password" class="field-error"></span>
+            </div>
+            <label class="remember">
+                <input asp-for="Input.RememberMe" />
+                <span>Remember me</span>
+            </label>
+            <button class="primary-button" type="submit">Sign in</button>
+        </form>
+        <p class="auth-foot">New to ADVT-RIDER? <a asp-page="/Register">Create an account</a></p>
+    </section>
+</main>
+</body>
+</html>

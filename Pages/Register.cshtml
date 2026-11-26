@@ -1,0 +1,48 @@
+@page
+@model advtrider.Pages.RegisterModel
+@{
+    Layout = null;
+    ViewData["Title"] = "Create account | ADVT-RIDER";
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>@ViewData["Title"]</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/auth.css" />
+</head>
+<body>
+<main class="auth-shell">
+    <section class="auth-card">
+        <div class="brand-mark">⚡</div>
+        <p class="eyebrow">ADVT-RIDER DISPATCH NETWORK</p>
+        <h1>Create account</h1>
+        <p class="subtitle">Register an account to access the ADVT-RIDER homepage.</p>
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="validation-summary"></div>
+            <div class="field">
+                <label asp-for="Input.Email">Email address</label>
+                <input asp-for="Input.Email" type="email" autocomplete="email" placeholder="name@example.com" />
+                <span asp-validation-for="Input.Email" class="field-error"></span>
+            </div>
+            <div class="field">
+                <label asp-for="Input.Password">Password</label>
+                <input asp-for="Input.Password" type="password" autocomplete="new-password" placeholder="At least 8 characters" />
+                <span asp-validation-for="Input.Password" class="field-error"></span>
+            </div>
+            <div class="field">
+                <label asp-for="Input.ConfirmPassword">Confirm password</label>
+                <input asp-for="Input.ConfirmPassword" type="password" autocomplete="new-password" placeholder="Re-enter password" />
+                <span asp-validation-for="Input.ConfirmPassword" class="field-error"></span>
+            </div>
+            <button class="primary-button" type="submit">Create account</button>
+        </form>
+        <p class="auth-foot">Already registered? <a asp-page="/Login">Sign in</a></p>
+    </section>
+</main>
+</body>
+</html>

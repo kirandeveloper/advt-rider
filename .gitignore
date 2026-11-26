@@ -1,0 +1,22 @@
+﻿cat > .gitignore <<'EOF'
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build folders
+bin/
+obj/
+
+# NuGet
+packages/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+EOF
